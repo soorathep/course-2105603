@@ -27,6 +27,9 @@ plugins:
 # jekyll-optional-front-matter, so any .md file left in scope is rendered, and a
 # stray Liquid tag inside a guide can break the whole build.
 exclude:
+  # 2105603 worked solutions: unpublished until released to students.
+  # To release: delete this entry and run tools/toggle_2105603_solutions.py release.
+  - teaching/2105603/files/week0*-solutions.pdf
   - MAINTENANCE.md
   - NEW_PAPER_GUIDE.md
   - PEOPLE_GUIDE.md
