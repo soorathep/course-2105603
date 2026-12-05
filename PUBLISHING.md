@@ -61,6 +61,25 @@ published URL, scope of validation and any broken links or remaining issues.
 Keep detailed QA receipts locally outside the public Pages artifact. Do not
 claim exhaustive link validation when only a sample was checked.
 
+## 2105603 worked solutions are held until release
+
+The owner decided on 5 December 2026 that the Week 3 to 5 worked solutions
+(`week03-solutions.pdf`, `week04-solutions.pdf`, `week05-solutions.pdf`) stay
+unpublished and out of search engines until they are released to students.
+
+- The course site does not serve them: `_config.yml` excludes
+  `teaching/2105603/files/week0*-solutions.pdf`, and the pages show
+  "(released later)" in place of the links.
+- The offline package `teaching/2105603/files/thermodynamics-offline.zip` and
+  its Release asset must not contain them. `build-offline.py` still copies
+  every PDF in `files/`, and `validate-offline.py` still expects the solutions.
+  After any rebuild, run
+  `python3 tools/clean_offline_zip.py REBUILT.zip CLEAN.zip` and publish only
+  the cleaned archive. The tool stops if the package wording has changed.
+- To release: delete the `_config.yml` exclude entry, run
+  `python3 tools/toggle_2105603_solutions.py release <html files>`, rebuild the
+  offline package without the cleaning step, then publish and verify as usual.
+
 Annual archival preparation is separate from routine publishing. Follow
 [ARCHIVING.md](ARCHIVING.md); a Pages deployment does not authorize a Zenodo
 publication or removal of legacy materials.
