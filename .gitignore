@@ -41,3 +41,7 @@ data/raw/
 
 # Quarto Reveal.js libraries for the published 2027 decks
 !teaching/2105603/slides-2027/*_files/libs/revealjs/dist/
+
+# 2105603 worked solutions are held until release (see PUBLISHING.md).
+# Local copies may exist for builds; they must not be committed before release.
+teaching/2105603/files/week0*-solutions.pdf

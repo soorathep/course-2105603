@@ -76,7 +76,12 @@ unpublished and out of search engines until they are released to students.
   After any rebuild, run
   `python3 tools/clean_offline_zip.py REBUILT.zip CLEAN.zip` and publish only
   the cleaned archive. The tool stops if the package wording has changed.
-- To release: delete the `_config.yml` exclude entry, run
+- The three PDFs are not tracked in this public repository. `.gitignore` keeps
+  local copies (the builders recreate them in `teaching/2105603/files/`) from
+  being committed by accident. Earlier commits still contain them, and the
+  builders under `_teaching-src/2105603/` still contain the solution text.
+- To release: delete the `.gitignore` entry and the `_config.yml` exclude
+  entry, add the three PDFs back to `teaching/2105603/files/`, run
   `python3 tools/toggle_2105603_solutions.py release <html files>`, rebuild the
   offline package without the cleaning step, then publish and verify as usual.
 
