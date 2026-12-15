@@ -13,7 +13,7 @@ format:
 ---
 
 ::: {.draft-note}
-Draft for 2027. If you are taking the course this year, use the current course page.
+2027 draft notes · 2026 course materials are on the course home page.
 :::
 
 ::: {.purpose}

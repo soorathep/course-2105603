@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 2105603 Advanced Chemical Engineering Thermodynamics
+title: 2105603 Advanced Chemical Engineering Thermodynamics | 2026 Course Materials
 permalink: /teaching/2105603/
 description: Graduate course on advanced chemical engineering thermodynamics — molecular thermodynamics, equations of state, activity coefficient models, multicomponent phase and reaction equilibrium. Module slides, lecture notes and Python notebooks.
 ---
@@ -27,10 +27,17 @@ description: Graduate course on advanced chemical engineering thermodynamics —
 .selfcheck li summary:hover{color:var(--prussian)}
 .selfcheck li details p{margin-top:8px;font-size:.9rem;color:var(--ink-soft);
   border-left:2px solid var(--sodium);padding-left:13px}
+  .course-versions-link {font-size:.9rem;margin:0 0 24px}
+  .course-editions {border-top:1px solid var(--line);margin-top:44px;padding-top:22px;scroll-margin-top:90px}
+  .course-editions h3 {font-size:1.25rem;margin-bottom:12px}
+  .edition-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+  .edition-item {padding:14px 16px;border:1px solid var(--line);border-radius:5px;background:var(--paper-2);scroll-margin-top:90px}
+  .edition-item h4 {font:600 1rem Archivo,sans-serif;margin:0 0 6px}
+  .edition-item p {margin:0;font-size:.9rem}
 </style>
-<section>
+<section id="course-2026">
   <div class="sec-head">
-    <div class="mono eyebrow">Teaching · Graduate · {{ c.code }}</div>
+    <div class="mono eyebrow">{{ c.code }} · 2026 course materials</div>
     <h2>Advanced Chemical Engineering Thermodynamics</h2>
   </div>
 
@@ -38,10 +45,7 @@ description: Graduate course on advanced chemical engineering thermodynamics —
 
   {% include course-start.html %}
 
-  <p id="archive-2026">
-    <a href="https://github.com/soorathep/2026-course-2105603-archive/tree/67dee2775dfe8e9a20bdbd91877f7a8800f23437">2026 course archive</a>
-    <small>· Restricted to authorized GitHub users</small>
-  </p>
+  <p class="course-versions-link"><a href="#course-editions">Other editions and instructor archive</a></p>
 
   <div class="note" style="margin-bottom:30px">
     <strong>After midterm: six core sessions and a Week 7 review workshop.</strong>
@@ -324,4 +328,19 @@ description: Graduate course on advanced chemical engineering thermodynamics —
     reference library, or an analytical limit. An unverified result scores zero
     whether or not it happens to be right.
   </div>
+
+  <section class="course-editions" id="course-editions" aria-labelledby="course-editions-title">
+    <h3 id="course-editions-title">Other editions and instructor archive</h3>
+    <div class="edition-grid">
+      <section class="edition-item" aria-labelledby="preview-2027-title">
+        <h4 id="preview-2027-title">2027 draft preview</h4>
+        <p><a href="{{ site.baseurl }}/teaching/2105603/slides-2027/">Preview the 2027 sessions and Labs</a></p>
+      </section>
+      <section class="edition-item" id="archive-2026" aria-labelledby="archive-2026-title">
+        <h4 id="archive-2026-title">2026 instructor archive</h4>
+        <p><a href="https://github.com/soorathep/2026-course-2105603-archive/tree/67dee2775dfe8e9a20bdbd91877f7a8800f23437">Open the private GitHub archive</a></p>
+        <p>GitHub access is limited to authorized users.</p>
+      </section>
+    </div>
+  </section>
 </section>
