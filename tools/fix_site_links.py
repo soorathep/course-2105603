@@ -1,5 +1,6 @@
 from pathlib import Path
 import re,sys
+from compact_site import compact_pages
 site=Path('_site'); repo=sys.argv[1]; code=sys.argv[2]
 prefix='/'+repo
 # Root-relative references produced by hand-written/Quarto files need the project-site prefix.
@@ -26,3 +27,5 @@ for route in ['teaching/2105315/slides/exit.html']:
  if f.exists():
   dest='https://www.skhgroup.net/'+route
   f.write_text('<!doctype html><meta charset="utf-8"><title>Course feedback</title><script>location.replace('+repr(dest)+'+location.search+location.hash)</script><a href="'+dest+'">Open feedback form</a>')
+
+compact_pages()
